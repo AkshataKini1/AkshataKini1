@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm Akshata Kini, a Data Scientist focused on building to solve real problems for users. I focus on creating data products and analytics solutions that are practical and human-centered.
+I'm Akshata Kini, a Technical Product Manager / Data Scientist focused on building to solve real problems for users. I focus on creating data products and analytics solutions.
 
 ### A few things about me 🙋‍♀️ :star2:
 - I’ve worked on end-to-end analytics reporting and data products, from problem framing and data modeling to delivery and iteration
@@ -11,9 +11,9 @@ I'm Akshata Kini, a Data Scientist focused on building to solve real problems fo
 
 :pencil: I enjoy simplifying complex ideas and sharing what I learn along the way. I regularly write about my learnings on Medium.
 
-:seedling: Currently exploring ML and upskilling in AI, with a strong ability to quickly grasp new concepts and domains.
+:seedling: Currently exploring and upskilling in AI, with a strong ability to quickly grasp new concepts and domains.
 
-:handshake: I'm looking to collaborate on data projects that create value for others in any field.
+:handshake: I'm looking to collaborate on analytics/AI/data projects that create value for others in any field.
 
 :speech_balloon: Reach out to ask me about getting into data science or brainstorm a project idea or if you need help with a project.
 
