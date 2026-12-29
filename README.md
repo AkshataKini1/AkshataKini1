@@ -1,6 +1,6 @@
 # Hi, I'm Akshata 👋
 
-**Technical Product Manager | Data & Analytics | Marketing Background | Curious Builder**
+**Technical Product Manager | Data & Analytics | Marketing Background | Builder**
 
 I enjoy turning complex problems into simple, meaningful solutions. With a background spanning **Marketing, Data Science, and Product**, I bring together an understanding of business, users, and technology to build solutions that create value.
 
